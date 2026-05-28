@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "Home",
+    "welcome": "Welcome",
+    "gallery": "Gallery",
+    "parents": "Parents",
+    "grandparents": "Grandparents",
+    "details": "Event Details",
+    "timeline": "Timeline",
+    "location": "Location",
+    "contact": "Contact"
+  },
+  "hero": {
+    "ceremony": "Ear Piercing Ceremony",
+    "childName": "Magizhiniya & Keshav",
+    "subtitle": "With the blessings of God and our elders, we joyfully invite you to celebrate this sacred milestone",
+    "date": "Friday, July 24, 2026",
+    "scrollDown": "Scroll to explore"
+  },
+  "welcome": {
+    "title": "Welcome",
+    "subtitle": "A Sacred Blessing",
+    "description": "We are overjoyed to invite you to the ear piercing ceremony of our beloved children. This auspicious occasion marks a sacred tradition in our culture, and your presence and blessings will make this day truly special.",
+    "quote": "\"A child's smile is the most beautiful ornament in the world.\""
+  },
+  "parents": {
+    "title": "Parents",
+    "father": "Mr. Karthikeyan",
+    "fatherTitle": "Father",
+    "mother": "Mrs. Priya",
+    "motherTitle": "Mother",
+    "message": "With immense joy and gratitude, we invite you to celebrate this blessed occasion with us."
+  },
+  "grandparents": {
+    "title": "Grandparents",
+    "paternalGrandfather": "Mr. D. Velu",
+    "paternalGrandfatherTitle": "Grandfather",
+    "paternalGrandmother": "Mrs. Arivazhagi",
+    "paternalGrandmotherTitle": "Grandmother",
+    "maternalGrandfather": "Mr. D. Velu",
+    "maternalGrandfatherTitle": "Grandfather",
+    "maternalGrandmother": "Mrs. Arivazhagi",
+    "maternalGrandmotherTitle": "Grandmother"
+  },
+  "childGallery": {
+    "title": "Our Little Star",
+    "subtitle": "Precious Moments",
+    "description": "Every smile, every laugh — cherished memories of our little one"
+  },
+  "eventDetails": {
+    "title": "Event Details",
+    "subtitle": "Join Us in Celebration",
+    "date": "Date",
+    "dateValue": "Friday, July 24, 2026",
+    "time": "Time",
+    "timeValue": "10:00 AM - 1:00 PM",
+    "venue": "Venue",
+    "venueValue": "Sakthivel Thirumana Mahal",
+    "address": "Address",
+    "addressValue": "Villupuram Road, Vettavalam, Tamil Nadu",
+    "dress": "Dress Code",
+    "dressValue": "Traditional / Ethnic Wear",
+    "lunch": "Lunch",
+    "lunchValue": "Non-Veg Lunch Provided"
+  },
+  "countdown": {
+    "title": "Counting Down to the Big Day",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "eventPassed": "The celebration has begun!"
+  },
+  "familyGallery": {
+    "title": "Family Gallery",
+    "subtitle": "Moments to Remember"
+  },
+  "location": {
+    "title": "Location",
+    "subtitle": "Find Us Here",
+    "venueName": "Sri Murugan Kalyana Mahal",
+    "address": "123, Anna Salai, Chennai - 600 001, Tamil Nadu, India",
+    "getDirections": "Get Directions",
+    "viewOnMaps": "View on Google Maps"
+  },
+  "blessings": {
+    "title": "Blessings",
+    "subtitle": "We Request Your Presence and Blessings",
+    "description": "Your blessings are the greatest gift you can give our child. We humbly request your presence to shower our little one with your love and blessings on this auspicious day.",
+    "quote": "\"May you be blessed with good health, wisdom, and joy throughout your life.\""
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd Love to Hear From You",
+    "fatherContact": "Father",
+    "motherContact": "Mother",
+    "phone": "Phone",
+    "email": "Email",
+    "rsvp": "RSVP",
+    "rsvpMessage": "Please confirm your attendance by July 20, 2026",
+    "confirmAttendance": "Confirm Attendance",
+    "name": "Your Name",
+    "message": "Your Message",
+    "send": "Send Message",
+    "messagePlaceholder": "Write your blessings or message here..."
+  },
+  "footer": {
+    "madeWith": "Made with",
+    "love": "love",
+    "for": "for",
+    "childName": "Magizhiniya & Keshav's",
+    "ceremony": "Ear Piercing Ceremony",
+    "copyright": "© 2025 All Rights Reserved"
+  },
+  "langSwitch": {
+    "tamil": "தமிழ்",
+    "english": "English"
+  }
+}
